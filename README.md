@@ -2,21 +2,23 @@
 
 # Hi, I'm Nishtha Garg 👋
 
-**B.Tech CSE Undergraduate • Full-Stack & AI/ML Developer • DSA Enthusiast**
-
-Building scalable web applications, applied machine learning systems, and strong CS fundamentals.
+<a href="https://github.com/Nishtha-projects">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=B.Tech+CSE+Undergraduate;Full-Stack+%26+AI%2FML+Developer;C%2B%2B+%26+DSA+Enthusiast;Building+Real-World+Projects" alt="Typing SVG" />
+</a>
 
 <p>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank">
+  <a href="https://www.linkedin.com/in/Nishtha-projects" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:YOUR-EMAIL@gmail.com">
+  <a href="mailto:Nishtha17217@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://devpost.com/YOUR-DEVPOST" target="_blank">
-    <img src="https://img.shields.io/badge/Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white" alt="Devpost" />
+  <a href="https://github.com/Nishtha-projects" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
+
+<img src="https://komarev.com/ghpvc/?username=Nishtha-projects&label=Profile%20Views&color=58A6FF&style=flat-square" alt="Profile Views" />
 
 </div>
 
@@ -29,16 +31,32 @@ Building scalable web applications, applied machine learning systems, and strong
 - 🔬 Currently exploring **Statistical Machine Learning**, **Computer Vision (ONNX/MobileNetV3)**, and **Behavioural Biometrics** for continuous authentication.
 - 🤝 Open to **hackathons, open-source contributions, and SWE / ML internships**.
 
+<details>
+<summary><b>⚡ Click to see my Core CS & Research Interests</b></summary>
+<br/>
+
+- **Core Computer Science:** Data Structures & Algorithms (C++), Database Management Systems (SQL/DBMS), Computer Architecture, Probability & Statistics.
+- **Machine Learning & AI:** Supervised & Unsupervised Learning (SVM, KNN, Naive Bayes, K-Means, DBSCAN), NLP, and Computer Vision.
+- **Research Focus:** AI-driven continuous authentication using typing patterns and mouse dynamics for session hijacking detection.
+
+</details>
+
 ---
 
 ### 🚀 Featured Projects
 
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| [**Aaroh Marketplace**](https://github.com/Nishtha-projects/AAROH-MARKETPLACE-) | Living Indian craft marketplace & journal featuring artisan profiles, OAuth + CAPTCHA auth, and ML-powered craft image classification. | `React` `Vite` `Supabase` `MobileNetV3` `ONNX` `Vercel` |
-| **Mental Health Chatbot** | Conversational AI assistant designed to provide supportive, intent-aware responses using natural language processing. | `Python` `NLP` `Machine Learning` |
-| **BrainBoost** | Interactive desktop/learning application built to strengthen concept retention and structured practice. | `Java` `OOP` |
-| **Continuous Auth Research** | Literature survey & workflow design on AI-driven behavioural biometrics (typing & mouse dynamics) for session hijacking detection. | `AI Security` `Biometrics` `ML` |
+| Project | Description | Tech Stack | Link |
+| :--- | :--- | :--- | :---: |
+| **Aaroh Marketplace** | Living Indian craft marketplace & journal featuring regional artisan profiles, OAuth + CAPTCHA auth, and ML-powered craft image classification. | `React` `Vite` `Supabase` `MobileNetV3` `ONNX` `Vercel` | [View Repo](https://github.com/Nishtha-projects/AAROH-MARKETPLACE-) |
+| **Mental Health Chatbot** | Conversational AI assistant designed to provide supportive, intent-aware responses using natural language processing. | `Python` `NLP` `ML` | [Explore](https://github.com/Nishtha-projects?tab=repositories) |
+| **BrainBoost** | Interactive Java learning application built to strengthen concept retention and structured practice. | `Java` `OOP` | [Explore](https://github.com/Nishtha-projects?tab=repositories) |
+| **Continuous Auth Research** | Literature survey & workflow design on AI-driven behavioural biometrics for session hijacking detection. | `AI Security` `Biometrics` `ML` | [Profile](https://github.com/Nishtha-projects) |
+
+<div align="center">
+  <a href="https://github.com/Nishtha-projects?tab=repositories" target="_blank">
+    <img src="https://img.shields.io/badge/View_All_Repositories-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="View All Repositories" />
+  </a>
+</div>
 
 ---
 
@@ -74,12 +92,16 @@ Building scalable web applications, applied machine learning systems, and strong
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Nishtha-projects&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nishtha-projects&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=8B949E" alt="Top Languages" />
+  <a href="https://github.com/Nishtha-projects">
+    <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Nishtha-projects&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" alt="GitHub Stats" />
+    <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nishtha-projects&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=8B949E" alt="Top Languages" />
+  </a>
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Nishtha-projects&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&currStreakNum=58A6FF&sideNums=8B949E&dates=8B949E" alt="GitHub Streak" />
+  <a href="https://github.com/Nishtha-projects">
+    <img src="https://streak-stats.demolab.com?user=Nishtha-projects&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&currStreakNum=58A6FF&sideNums=8B949E&dates=8B949E" alt="GitHub Streak" />
+  </a>
 </div>
 
 ---
