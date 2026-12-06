@@ -1,32 +1,89 @@
-# Hi, I'm Nishtha 👋
+<div align="center">
 
-🎓 B.Tech CSE Student | 💻 C++ & DSA | 🐍 Python | ☕ Java
+# Hi, I'm Nishtha Garg 👋
 
-I'm a Computer Science student interested in **Data Structures & Algorithms, AI, and Software Development**.
+**B.Tech CSE Undergraduate • Full-Stack & AI/ML Developer • DSA Enthusiast**
 
-## 🚀 What I'm Working On
+Building scalable web applications, applied machine learning systems, and strong CS fundamentals.
 
-- 📚 Learning **C++ & Data Structures & Algorithms**
-- 🤖 Building **AI-based projects**
-- 💻 Improving my problem-solving and programming skills
-- 🌱 Exploring new technologies and development tools
+<p>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:YOUR-EMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://devpost.com/YOUR-DEVPOST" target="_blank">
+    <img src="https://img.shields.io/badge/Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white" alt="Devpost" />
+  </a>
+</p>
 
-## 🛠️ Tech Stack
-
-- **Languages:** C++, Python, Java
-- **Core:** Data Structures & Algorithms
-- **AI/ML:** Python, NLP
-- **Tools:** VS Code, Git, GitHub
-
-## 📌 Featured Projects
-
-- 🧠 **Mental Health Chatbot** — Python-based AI chatbot
-- ☕ **BrainBoost** — Java learning application
-
-## 🎯 Current Goal
-
-> Build strong DSA fundamentals, create meaningful projects, and grow as a software developer.
+</div>
 
 ---
 
-⭐ Thanks for visiting my profile!
+### 👨‍💻 About Me
+
+- 🎓 Pursuing **B.Tech in Computer Science & Engineering** at Bennett University.
+- ⚡ Focused on **Data Structures & Algorithms (C++)**, **Full-Stack Web Development**, and **Applied Machine Learning**.
+- 🔬 Currently exploring **Statistical Machine Learning**, **Computer Vision (ONNX/MobileNetV3)**, and **Behavioural Biometrics** for continuous authentication.
+- 🤝 Open to **hackathons, open-source contributions, and SWE / ML internships**.
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| [**Aaroh Marketplace**](https://github.com/Nishtha-projects/AAROH-MARKETPLACE-) | Living Indian craft marketplace & journal featuring artisan profiles, OAuth + CAPTCHA auth, and ML-powered craft image classification. | `React` `Vite` `Supabase` `MobileNetV3` `ONNX` `Vercel` |
+| **Mental Health Chatbot** | Conversational AI assistant designed to provide supportive, intent-aware responses using natural language processing. | `Python` `NLP` `Machine Learning` |
+| **BrainBoost** | Interactive desktop/learning application built to strengthen concept retention and structured practice. | `Java` `OOP` |
+| **Continuous Auth Research** | Literature survey & workflow design on AI-driven behavioural biometrics (typing & mouse dynamics) for session hijacking detection. | `AI Security` `Biometrics` `ML` |
+
+---
+
+### 🛠️ Tech Stack
+
+**Languages**
+<p>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+</p>
+
+**Frameworks, ML & Cloud**
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+</p>
+
+**Developer Tools**
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+</p>
+
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Nishtha-projects&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" alt="GitHub Stats" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nishtha-projects&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=8B949E" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Nishtha-projects&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&currStreakNum=58A6FF&sideNums=8B949E&dates=8B949E" alt="GitHub Streak" />
+</div>
+
+---
+
+<div align="center">
+  <sub><i>“Strong fundamentals, clean code, and projects that solve real problems.”</i></sub>
+</div>
